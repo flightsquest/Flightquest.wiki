@@ -2,8 +2,7 @@
 
 Ready to score the best deals on flights? JetBlue’s Best Fare Finder tool allows for easy destination exploration and budget-friendly pricing. Whether you’re looking to book an impromptu trip or plotting a major journey in advance, this guide will help you work the low-fare calendar to compare dates, sure up savings and bring your dream trip closer into view.
 
- ![Flights Quest](https://pin.it/7ndFnSBTa)
-
+ 
 **How It Works:**
 
 How to Use It: Go to JetBlue’s website and click on the Best Fare Finder function.
